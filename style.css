@@ -1,0 +1,55 @@
+body {
+    background-color: aliceblue;
+}
+
+h2 {
+    font-family: verdana;
+    font-size: 25px;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333333;
+    display: flex;
+    /* font-family: verdana; */
+    /* font-size: 20; */
+    justify-content: right;
+}
+
+ul li {
+    float: right;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul li a :hover {
+    background-color: #111111;
+}
+p2{
+    font-family: Verdana;
+    font-size: 15px;
+}
+
+ul li a.active {
+  background-color: #04AA6D;
+}
+
+form {
+    font-family: verdana;
+    font-size: 15px;
+}
+table, th,  td{
+    font-family: verdana;
+    font-size: 17;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
